@@ -7,7 +7,7 @@
 
 <p><a href="https://github.com/JVinrey"><picture>
   <source media="(max-width: 600px)" srcset="./assets/terminal-mobile.svg" />
-  <img src="./assets/terminal.svg" width="100%" alt="Usuario JVinrey. Ingeniería de Software, séptimo semestre. QA y frontend en Trillion Quest. Foco: frontend y diseño web." />
+  <img src="./assets/terminal.svg" width="100%" alt="Usuario JVinrey. Ingeniería de Software, séptimo semestre. QA y frontend. Foco: frontend y diseño web." />
 </picture></a></p>
 
 - 🎯 **7mo semestre** de Ingeniería de Software en la ULEAM, con foco en **Frontend & UI/UX**.
