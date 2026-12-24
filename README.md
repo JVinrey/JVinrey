@@ -1,6 +1,6 @@
 <p><a href="https://github.com/JVinrey"><picture>
   <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg" />
-  <img src="./assets/header.svg" width="100%" alt="Josué Vinces. Frontend, QA en Trillion Quest y desarrollo con IA. Manta, Ecuador." />
+  <img src="./assets/header.svg" width="100%" alt="Josué Vinces. Frontend, QA y desarrollo con IA. Manta, Ecuador." />
 </picture></a></p>
 
 ### 🌌 Sobre mí
