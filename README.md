@@ -1,17 +1,17 @@
 <p><a href="https://github.com/JVinrey"><picture>
   <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg" />
-  <img src="./assets/header.svg" width="100%" alt="Josué Vinces. Frontend, QA y desarrollo con IA. Manta, Ecuador." />
+  <img src="./assets/header.svg" width="100%" alt="Josué Vinces. Full Stack Developer, frontend y desarrollo con IA. Manta, Ecuador." />
 </picture></a></p>
 
 ### 🌌 Sobre mí
 
 <p><a href="https://github.com/JVinrey"><picture>
   <source media="(max-width: 600px)" srcset="./assets/terminal-mobile.svg" />
-  <img src="./assets/terminal.svg" width="100%" alt="Usuario JVinrey. Ingeniería de Software, séptimo semestre. QA y frontend. Foco: frontend y diseño web." />
+  <img src="./assets/terminal.svg" width="100%" alt="Usuario JVinrey. Ingeniería de Software, séptimo semestre. Full Stack y QA en Trillion Quest. Foco: full stack, fuerte en frontend." />
 </picture></a></p>
 
-- 🎯 **7mo semestre** de Ingeniería de Software en la ULEAM, con foco en **Frontend & UI/UX**.
-- 🧪 **QA y frontend en Trillion Quest:** pruebo el sistema, reporto errores, desarrollo funcionalidades y rediseño páginas.
+- 🎯 **7mo semestre** de Ingeniería de Software en la ULEAM, con foco en **desarrollo Full Stack** y mi fuerte en **Frontend & UI/UX**.
+- 🧪 **Full Stack y QA en Trillion Quest:** pruebo el sistema, reporto errores, desarrollo funcionalidades de frontend y backend, y rediseño páginas.
 - 🎨 Creo interfaces modernas, limpias e intuitivas para celulares y PC.
 - 🤖 **AI-Assisted Developer:** construyo con **Claude, Kiro, Gemini y Codex**, y compruebo el resultado con pruebas.
 - ⚙️ **Backend:** APIs en Next.js y Node, bases de datos con **PostgreSQL / Supabase** y **Prisma**.
