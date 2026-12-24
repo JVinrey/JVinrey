@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 16" width="900" height="16" role="img" aria-label=""><defs><style>
+.t{font-family:Title,'Segoe UI',sans-serif;font-weight:700}
+.m{font-family:Mono,Consolas,monospace}
+@keyframes twinkle{from{opacity:.12}to{opacity:.95}}
+.st{animation:twinkle 3s infinite alternate ease-in-out}
+@keyframes run{from{transform:translateX(-10px)}to{transform:translateX(1100px)}}.run{animation:run 6s infinite ease-in-out}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><clipPath id="frame"><rect width="900" height="16" rx="0"/></clipPath><linearGradient id="tail"><stop stop-color="#00aaff" stop-opacity="0"/><stop offset="1" stop-color="#ff6b35"/></linearGradient></defs><g clip-path="url(#frame)"><path d="M0 8h900" stroke="#232842" stroke-width="1.5"/><g class="run"><rect x="-190" y="7" width="190" height="2" rx="1" fill="url(#tail)"/><circle cy="8" r="3" fill="#ff6b35"/><circle cy="8" r="7" fill="#ff6b35" opacity=".25"/></g></g></svg>
